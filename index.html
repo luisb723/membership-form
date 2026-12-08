@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Membership Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <form id="membership-form">
+    <h2>Membership Registration</h2>
+
+    <div class="form-group">
+      <label for="first-name">First Name:</label>
+      <input type="text" id="first-name" name="first-name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="last-name">Last Name:</label>
+      <input type="text" id="last-name" name="last-name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+
+    <div class="form-group">
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" minlength="6" required>
+    </div>
+
+    <div class="form-group">
+      <label>Membership Type:</label>
+      <div class="radio-group">
+        <label for="basic"><input type="radio" id="basic" name="membership-type" value="Basic" required> Basic</label>
+        <label for="premium"><input type="radio" id="premium" name="membership-type" value="Premium"> Premium</label>
+        <label for="vip"><input type="radio" id="vip" name="membership-type" value="VIP"> VIP</label>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Interests / Add-ons:</label>
+      <div class="checkbox-group">
+        <label for="newsletter"><input type="checkbox" id="newsletter" name="features" value="Newsletter">
+          Newsletter</label>
+        <label for="sms-alerts"><input type="checkbox" id="sms-alerts" name="features" value="SMS Alerts"> SMS
+          Alerts</label>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="notes">Additional Notes:</label>
+      <textarea id="notes" name="notes" rows="3" placeholder="Optional comments..."></textarea>
+    </div>
+
+    <button type="submit">Register</button>
+    <p id="form-message" aria-live="polite"></p>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
